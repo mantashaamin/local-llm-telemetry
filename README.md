@@ -1,6 +1,6 @@
 
 
-https://github.com/user-attachments/assets/34f91b7b-dac8-4e81-8e45-424b913bd173
+
 
 # Local LLM Telemetry & Memory-Managed CLI
 
