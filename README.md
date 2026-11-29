@@ -1,3 +1,7 @@
+
+
+https://github.com/user-attachments/assets/34f91b7b-dac8-4e81-8e45-424b913bd173
+
 # Local LLM Telemetry & Memory-Managed CLI
 
 A 100% offline, zero-API-key terminal interface for local LLMs built to measure inference physics (**TTFT**, **TPS**, **token growth**) and manage context windows via a Sliding Window trimmer.
